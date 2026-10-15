@@ -1,5 +1,5 @@
 import { Router } from "express";
-import CategoryRoutes from "./modules/category/category.routes.js";
+import CategoryRoutes from "./modules/produto/produto.routes.js";
 
 const routes = Router();
 
