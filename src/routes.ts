@@ -1,5 +1,5 @@
 import { Router } from "express";
-import CategoryRoutes from "./modules/produto/produto.routes.js";
+import ProdutoRoutes from "./modules/produto/produto.routes.js";
 
 const routes = Router();
 
@@ -10,6 +10,6 @@ routes.get("/teste", (request, response) => {
     });
 });
 
-routes.use("/categories", CategoryRoutes);
+routes.use("/produtos", ProdutoRoutes);
 
 export default routes;
