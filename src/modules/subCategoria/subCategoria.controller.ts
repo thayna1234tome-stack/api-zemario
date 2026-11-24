@@ -43,13 +43,13 @@ class SubCategoriaController {
                 message: "Id inválido",
             });
         }
-        const produto = await subCategoriaService.update(id, {
+        const subCategoria = await subCategoriaService.update(id, {
         nome,
         descricao,
         codigo,
         status,
         });
-        return resp.status(200).json(produto);
+        return resp.status(200).json(subCategoria);
     }
 
 

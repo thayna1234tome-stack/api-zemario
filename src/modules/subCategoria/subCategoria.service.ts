@@ -4,7 +4,7 @@ import type {
     IUpdateSubCategoriaDTO
 } from "./subCategoria.types.js";
 
-class ProdutoService {
+class SubCategoriaService {
 
     public async create(data:ICreateSubCategoriaDTO) {
         const subCategoria = await SubCategoria.create({

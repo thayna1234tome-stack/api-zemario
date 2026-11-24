@@ -1,7 +1,7 @@
 import mongoose, { Schema } from "mongoose";
-import type { ISubCategoria } from "./subcategoria.types.js";
+import type { ISubCategoria } from "./subCategoria.types.js";
 
-const produtoSchema = new mongoose.Schema({
+const subCategoriaSchema = new mongoose.Schema({
     nome: {
         type: String,
         required: true

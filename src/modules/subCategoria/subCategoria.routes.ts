@@ -2,7 +2,7 @@ import { Router } from "express";
 import SubCategoriaController from "./subCategoria.controller.js";
 import subCategoriaController from "./subCategoria.controller.js";
 
-const SubCategoria Routes = Router();
+const SubCategoriaRoutes = Router();
 
 SubCategoriaRoutes.post('/', SubCategoriaController.create);
 SubCategoriaRoutes.get('/', SubCategoriaController.findAll);
