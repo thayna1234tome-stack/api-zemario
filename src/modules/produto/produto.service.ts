@@ -12,7 +12,8 @@ class ProdutoService {
             descricao: data.descricao,
             preco: data.preco,
             status: data.status,
-            subCategoria: data.subCategoria
+            subCategoria: data.subCategoria,
+            imagem: data.imagem,
         });
 
         return produto;

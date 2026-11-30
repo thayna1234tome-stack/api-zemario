@@ -3,7 +3,8 @@ export interface IProduto {
     descricao: string,
     preco: number,
     status: boolean,
-    subCategoria: string
+    subCategoria: string,
+    imagem: string,
 }
 
 export interface ICreateProdutoDTO {
@@ -11,7 +12,8 @@ export interface ICreateProdutoDTO {
     descricao: string,
     preco: number,
     status: boolean,
-    subCategoria: string
+    subCategoria: string,
+    imagem: string,
 }
 
 export interface IUpdateProdutoDTO {
@@ -19,4 +21,5 @@ export interface IUpdateProdutoDTO {
     descricao: string,
     preco: number,
     status: boolean,
+    imagem: string,
 }
