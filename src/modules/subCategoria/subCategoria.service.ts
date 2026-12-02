@@ -19,7 +19,7 @@ class SubCategoriaService {
     }
 
     public async findAll(){
-        return await SubCategoria.find();
+        return await SubCategoria.find().populate("categoria");
     }
 
     public async findByIdService(id:string){
