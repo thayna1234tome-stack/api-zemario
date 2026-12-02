@@ -5,6 +5,7 @@ export interface IProduto {
     status: boolean,
     subCategoria: string,
     imagem: string,
+    ingredientes: string,
 }
 
 export interface ICreateProdutoDTO {
@@ -14,6 +15,7 @@ export interface ICreateProdutoDTO {
     status: boolean,
     subCategoria: string,
     imagem: string,
+    ingredientes: string,
 }
 
 export interface IUpdateProdutoDTO {
@@ -22,4 +24,5 @@ export interface IUpdateProdutoDTO {
     preco: number,
     status: boolean,
     imagem: string,
+    ingredientes: string,
 }

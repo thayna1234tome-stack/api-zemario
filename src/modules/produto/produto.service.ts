@@ -14,6 +14,7 @@ class ProdutoService {
             status: data.status,
             subCategoria: data.subCategoria,
             imagem: data.imagem,
+            ingredientes: data.ingredientes
         });
 
         return produto;

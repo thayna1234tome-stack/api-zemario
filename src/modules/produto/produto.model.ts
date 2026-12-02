@@ -26,7 +26,11 @@ const produtoSchema = new mongoose.Schema({
     imagem: {
         type: String,
         required: true
-    }
+    },
+    ingredientes: {
+        type: String,
+        required: true
+    },
 })
 
 const Produto = mongoose.model<IProduto>('Produto', produtoSchema);

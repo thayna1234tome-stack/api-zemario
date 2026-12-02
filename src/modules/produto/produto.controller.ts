@@ -4,7 +4,7 @@ import produtoService from "./produto.service.js";
 
 class ProdutoController {
     public async create(req: Request, resp: Response) {
-        const { nome, descricao, preco, status, subCategoria, imagem } = req.body ?? {};
+        const { nome, descricao, preco, status, subCategoria, imagem, ingredientes } = req.body ?? {};
         const produto = await produtoService.create({
             nome,
             descricao,
@@ -12,6 +12,7 @@ class ProdutoController {
             status,
             subCategoria,
             imagem,
+            ingredientes,
         });
         return resp.status(201).json(produto);
     }
@@ -38,7 +39,7 @@ class ProdutoController {
 
     public async update(req: Request, resp: Response): Promise<Response> {
         const { id } = req.params ?? {};
-        const { nome, descricao, preco, status, imagem} = req.body ?? {};
+        const { nome, descricao, preco, status, imagem, ingredientes} = req.body ?? {};
         if (!id || typeof id !== "string") {
             return resp.status(400).json({
                 message: "Id inválido",
@@ -50,6 +51,7 @@ class ProdutoController {
         preco,
         status,
         imagem,
+        ingredientes,
         });
         return resp.status(200).json(produto);
     }
